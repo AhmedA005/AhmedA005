@@ -1,7 +1,7 @@
 <h1 align="center">Hey 👋 I'm Ahmed!</h1>
 
 <p align="center">
-  Junior Software Engineer | AI & Backend Enthusiast
+  Software Engineer | AI & Backend Enthusiast
 </p>
 
 ---
